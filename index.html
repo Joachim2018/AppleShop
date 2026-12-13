@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meet Orchard & Co. — beautifully grown apples, picked at their peak and delivered fresh from our family orchard."
+    />
+    <meta name="theme-color" content="#f8f7f1" />
+    <title>Orchard &amp; Co. — A better kind of apple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Fresh from the orchard</span>
+      <span class="announcement-separator">·</span>
+      <span>Free delivery on orders over $40</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Orchard and Co. home">
+        <span class="brand-mark" aria-hidden="true">o<span>.</span></span>
+        <span class="brand-name">orchard<span>&amp;co.</span></span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop apples</a>
+        <a href="#story">Our story</a>
+        <a href="#promise">Our promise</a>
+      </nav>
+
+      <button class="cart-button" type="button" aria-label="Open shopping bag">
+        <span class="cart-label">Your bag</span>
+        <span class="cart-count" aria-live="polite">0</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> GOOD THINGS GROW HERE
+          </p>
+          <h1 id="hero-heading" data-animate>
+            An apple<br />a day, <em>made</em><br /><em>extraordinary.</em>
+          </h1>
+          <p class="hero-description" data-animate data-animate-delay="140">
+            Sun-ripened, hand-picked, and delivered with a little orchard love.
+            Meet your new everyday favorite.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#shop"
+              >Shop the harvest <span aria-hidden="true">↗</span></a
+            >
+            <span class="harvest-note"
+              ><span class="harvest-dot"></span> The new harvest is in</span
+            >
+          </div>
+          <div class="hero-proof">
+            <div class="proof-avatars" aria-hidden="true">
+              <span>J</span><span>M</span><span>A</span>
+            </div>
+            <p><strong>Loved by 2,000+</strong><br />happy apple people</p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-wash"></div>
+          <span class="visual-kicker">GROWN WITH A LITTLE MORE CARE</span>
+          <iframe
+            title="Interactive 3D apple orchard scene"
+            src="https://my.spline.design/untitled-pMNlph6WnkpNk3wFpOyn4Nb8/"
+            title="Interactive 3D apple orchard scene"
+            frameborder="0"
+            loading="eager"
+            allow="autoplay; fullscreen"
+            width="100%"
+            height="100%"
+          ></iframe>
+          <div class="visual-caption">
+            <span class="caption-icon" aria-hidden="true">✳</span>
+            <span
+              ><strong>Picked at their peak.</strong><br />Never rushed. Always
+              remarkable.</span
+            >
+          </div>
+          <span class="visual-index">01 — 03</span>
+        </div>
+
+        <div class="hero-bottom">
+          <span>SMALL-BATCH. BIG-APPLE ENERGY.</span>
+          <a href="#shop"
+            >SCROLL TO DISCOVER <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
+
+      <section class="benefits" id="promise" aria-label="Our growing promise">
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">✳</span>
+          <span
+            ><strong>Picked by hand</strong
+            ><small>Never picked too soon</small></span
+          >
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">♡</span>
+          <span
+            ><strong>Grown with care</strong
+            ><small>Good to the core</small></span
+          >
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">↗</span>
+          <span
+            ><strong>From tree to you</strong
+            ><small>Fresh at your doorstep</small></span
+          >
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon" aria-hidden="true">♧</span>
+          <span
+            ><strong>Kind to the earth</strong
+            ><small>Thoughtfully farmed</small></span
+          >
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shop-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span> STRAIGHT FROM OUR TREES
+            </p>
+            <h2 id="shop-heading" data-animate>Meet the <em>good apples.</em></h2>
+          </div>
+          <p class="section-intro">
+            A little different, a lot delicious. Find the one<br
+              class="desktop-break"
+            />
+            that feels like you.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image image-crimson">
+              <img
+                src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Fresh red apples picked at the orchard"
+                loading="lazy"
+              />
+              <span class="product-tag">BESTSELLER</span>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="product-details">
+              <div>
+                <h3>Crimson Kiss</h3>
+                <p>Sweet · Juicy · A little flirty</p>
+              </div>
+              <span class="product-price">$8 <small>/ 4 pack</small></span>
+            </div>
+            <button
+              class="add-button"
+              type="button"
+              data-product="crimson"
+              aria-label="Add Crimson Kiss to bag"
+            >
+              Add to bag <span aria-hidden="true">+</span>
+            </button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image image-golden">
+              <img
+                src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="Golden apples with a fresh natural finish"
+                loading="lazy"
+              />
+              <span class="product-tag tag-light">SUNSHINE PICK</span>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="product-details">
+              <div>
+                <h3>Golden Hour</h3>
+                <p>Honeyed · Crisp · Golden glow</p>
+              </div>
+              <span class="product-price">$9 <small>/ 4 pack</small></span>
+            </div>
+            <button
+              class="add-button"
+              type="button"
+              data-product="golden"
+              aria-label="Add Golden Hour to bag"
+            >
+              Add to bag <span aria-hidden="true">+</span>
+            </button>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image image-orchard">
+              <img
+                src="https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                alt="A colorful harvest of orchard apples"
+                loading="lazy"
+              />
+              <span class="product-tag">THE WHOLE ORCHARD</span>
+              <span class="product-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="product-details">
+              <div>
+                <h3>Orchard Mix</h3>
+                <p>A little of everything, all lovely</p>
+              </div>
+              <span class="product-price">$12 <small>/ 6 pack</small></span>
+            </div>
+            <button
+              class="add-button"
+              type="button"
+              data-product="orchard"
+              aria-label="Add Orchard Mix to bag"
+            >
+              Add to bag <span aria-hidden="true">+</span>
+            </button>
+          </article>
+        </div>
+        <p class="shop-footnote">
+          Small batches, big flavor. Harvest availability changes with the
+          season.
+        </p>
+      </section>
+
+      <section class="story-section" id="story">
+        <div class="story-art" role="img" aria-label="A sunlit apple orchard">
+          <span class="story-stamp">GROWN<br />SLOWLY<br /><i>♡</i></span>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> A LITTLE ABOUT US
+          </p>
+          <h2 data-animate>Rooted in good<br />things. <em>Always.</em></h2>
+          <p>
+            We’re a small family orchard with a simple belief: the best apples
+            come from giving nature the time and care it deserves. No shortcuts,
+            no funny business. Just really good fruit.
+          </p>
+          <a class="text-link" href="#promise"
+            >A little more about our promise
+            <span aria-hidden="true">↗</span></a
+          >
+          <span class="story-signoff">With love, from our orchard.</span>
+        </div>
+      </section>
+
+      <section class="closing-banner">
+        <span class="closing-star" aria-hidden="true">✳</span>
+        <p data-animate>Good days start with <em>good apples.</em></p>
+        <a class="button button-light" href="#shop"
+          >Find your favorite <span aria-hidden="true">↗</span></a
+        >
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#" aria-label="Orchard and Co. home">
+        <span class="brand-mark" aria-hidden="true">o<span>.</span></span>
+        <span class="brand-name">orchard<span>&amp;co.</span></span>
+      </a>
+      <p>Good fruit. Good people. Good things growing.</p>
+      <span>© 2026 Orchard &amp; Co.</span>
+    </footer>
+
+    <div class="drawer-backdrop" hidden></div>
+    <aside class="cart-drawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-header">
+        <div>
+          <p class="eyebrow">YOUR LITTLE HARVEST</p>
+          <h2>Your bag <span class="drawer-count">(0)</span></h2>
+        </div>
+        <button
+          class="drawer-close"
+          type="button"
+          aria-label="Close shopping bag"
+        >
+          ×
+        </button>
+      </div>
+      <div class="cart-items"></div>
+      <div class="cart-empty">
+        <span aria-hidden="true">♡</span>
+        <p>Your bag is looking a little<br />like an empty orchard.</p>
+        <button class="continue-shopping" type="button">
+          Let's find you some apples
+        </button>
+      </div>
+      <div class="drawer-footer" hidden>
+        <p class="shipping-note">
+          You’re one step closer to a very good snack.
+        </p>
+        <div class="subtotal-row">
+          <span>Subtotal</span><strong class="cart-subtotal">$0</strong>
+        </div>
+        <p class="checkout-note">Shipping is calculated at checkout.</p>
+        <button class="checkout-button" type="button">
+          Checkout <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </aside>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

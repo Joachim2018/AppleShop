@@ -1,0 +1,14 @@
+{
+  "name": "orchard-and-co",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orchard & Co. apple storefront with Stripe Checkout",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "stripe": "^18.2.0"
+  }
+}
